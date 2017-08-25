@@ -1,5 +1,11 @@
-## Welcome to the co/ment wiki!
+## co/ment
 
-Contents:
+#### INTRODUCTION
 
-[API Documentation](https://github.com/ursa-majors/co-ment/wiki/API-documentation)
+The **co/ment** backend is a Node/Express app, connected to a hosted MongoDB database, and exposing RESTful API endpoints. 
+
+#### ROUTE DOCUMENTATION
+
+1. [Authentication Routes](https://github.com/ursa-majors/co-ment/wiki/Auth-Routes)
+2. [API Routes](https://github.com/ursa-majors/co-ment/wiki/API-Routes)
+3. [Static File Routes](https://github.com/ursa-majors/co-ment/wiki/Static-Routes)
