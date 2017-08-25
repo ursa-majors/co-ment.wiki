@@ -42,18 +42,32 @@ DELETE    /api/profile/:id          Delete user's own profile
 
 #### GETTING ALL USER PROFILES
 
-```
-========================== Route Description ===============================
-VERB      URL                       DESCRIPTION
-----------------------------------------------------------------------------
-GET       /api/profiles             Get all profiles
-```
-
 **Description:** Secured route that returns all user profiles found in the database.
 
 **Expects:** the http GET request must include
 
 1.   an Authorization header with the user's JWT
+
+**Example:**
+
+_Using Axios_
+
+```javascript
+// Set Auth header w/JWT. Sent with all ajax requests
+axios.defaults.headers.common['Authorization'] = `Bearer ${token}`;
+
+// ajax!
+axios.get('/api/profiles')
+    .then( (profiles) => {
+        // deal with the data
+        console.log(`profiles; ${profiles}`);
+    })
+    .catch(err => {
+        // deal with the error
+        console.log(`Error: ${err}`);
+    });
+
+```
 
 **Returns:** JSON; an array of user profile objects. Example response:
 
